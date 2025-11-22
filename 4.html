@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sounds of the Sea</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 1,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2fbaae",
+              "background-light": "#f6f8f8",
+              "background-dark": "#003f5c",
+              "accent-yellow": "#f7c948",
+              "accent-pink": "#ff6f61"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden group/design-root" style='font-family: "Plus Jakarta Sans", "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-10">
+<div class="layout-content-container flex flex-col w-full max-w-7xl flex-1">
+<div class="flex flex-wrap justify-between gap-4 p-4 items-center">
+<div class="flex min-w-72 flex-col gap-2">
+<p class="text-accent-yellow text-4xl sm:text-5xl font-black leading-tight tracking-tighter">Marine Creatures</p>
+<p class="text-white/80 text-base font-normal leading-normal">Discover the amazing animals of the ocean!</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 p-4">
+<div class="flex flex-col gap-4 rounded-lg p-4 bg-white/10 transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<a href="https://youtu.be/SThb-9F7y3o?si=T27e11Y9UWkAvAt1"><h3 class="text-accent-yellow text-2xl font-bold text-center">Clownfish</h3>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A friendly looking clownfish swimming near an anemone" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5Vq3OHCuNvO8Bwr3TXhEcN_L5UB2cf-xAhIEkDfVawiq4cMW3Yjjzq5UbwLcMEx0KN-wmQt3h19q_8TydQlxGicznwNxH22MxdarRq8VsmrCe-0D3IcAyRrHq9pbKOg3zZ_DwFQm74IsjyG0OfwO6QVdmZCZB_xKtDWxLDnjO0nXF1BktKV6strMFclLGIQ2T2f4UubMgdUS3fO2x-barWcGTPiINMfAvPA8GDCSJE2V83zHyUJFP2x4kioDQa4H3yQe05gQZ48tn");'></div></a>
+</div>
+<div class="flex flex-col gap-4 rounded-lg p-4 bg-white/10 transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<h3 class="text-accent-yellow text-2xl font-bold text-center">Dolphin</h3>
+<a href="https://youtu.be/lPtRX0OSSvM?si=zFVwBMiaUytpbUSL"><div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A smiling dolphin leaping out of the water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAG-VDfzlvoZpz6FeBMKtzCSgcCCXyKAf0BcxTcgz-IkUkLqxGN4jtueFiCaI1JrNi2WCPGXjBYKrmgwIpjxNbz_bOiqMxEmD_wJ-lyeKMGyCw1EtjVvsYwdqS4N0XwBKOarejwf_Wqkh-lEOCn8M-Khc4jDglHf9S7h3bPdyBsUTDFuuGaKkFU7PziV0-6QgHcUod6AyN68IdFFWqzw7ZfKqICgfR4rb1yUfLDDPeL0B_dxcIsJ837gH-AZnQ1Y5ezXOt5O3RL8HhX");'></div>
+</a>
+</div>
+<div class="flex flex-col gap-4 rounded-lg p-4 bg-white/10 transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<h3 class="text-accent-yellow text-2xl font-bold text-center">Sea Turtle</h3>
+<a href="https://youtu.be/MAyyyUFxO8U?feature=shared"><div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A majestic sea turtle gracefully swimming in the ocean" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCe2rnOVJzmNl0c-m5PeYfcRRm8DL1XofePDOSOWjqd5GmuEVzH1FduUafot19pTlO8V5Fh8f92Sj0nC8IE80fpfmOwMJjCdpxN61tEMg_XVpIfCZPO2DSnZ-9HmOFkYeGSa6FYyZ__rPjLCSsKDdyU-19TDV9JByLV5nUEFJsYhnz0Yz6qv1KCooZfLH53LT1_aCtcwTUBeq6pwoQy8A1x70fx_-u0KIt9BsK6WhRiKhtLJcVahwXSGbmLzTVM7zoqbeiS-AxARrpR");'></div>
+</a></div>
+<div class="flex flex-col gap-4 rounded-lg p-4 bg-white/10 transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<h3 class="text-accent-yellow text-2xl font-bold text-center">Jellyfish</h3>
+<a href="https://youtu.be/QUyxxn_IQEQ?feature=shared"><div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A colorful jellyfish with long tentacles floating in the deep blue sea" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxie1bRF77bfM6KqhotjNlpqof9GgUBUpD-iT7n3cVwewUu5CxybB0WfmdwJ21Y7diDkJttqkwOMlJjVwEbJ2Dbu_PGulsHHC4qhmBHqqGxHmXEbKYdKchuLxudJUaFpP0LSbOCEcr0XBJu2J91surOBqBLtWxlSHYMrCyArQ9WRAuat0IrsObDaC4pPskLDjGDp-udZFL8lZsoiDOvK57ZigKVmV1-HVuUDsOHPcdK_HU277jtI9kUat0MUkbRO0RwtaWZkwoqm93");'></div>
+</a>
+</div>
+<div class="flex flex-col gap-4 rounded-lg p-4 bg-white/10 transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<h3 class="text-accent-yellow text-2xl font-bold text-center">Octopus</h3>
+<a href="https://youtu.be/qTmI5RRl7To?feature=shared"><div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A curious octopus with large eyes and eight arms" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMbotzpgLrtCJPgcg0pB45SPakhadASF4tj2syi_MCkkt_Bwmvv_UzvEPUYjBuLGVhqFLxXyynaAwAkwCXzSqpHZLy15pbosK8Okb3qrrgUgmv602-1fhm8-EBBc0Xfa5CDz6aUGjfM2ZH7bFX-xgS7Hqnuj2w3lj2_AGiHB3QVFl5SEyTbrVXl0TRNJt55k0kNRw1DHIW5q1v_M7MtuuE5C8GSTRbP-Ui4_5TSWJ_UZbEGu_UQMjtWc02TiKgSHisPSgDLdSYbQw9");'></div>
+</a>
+</div>
+<div class="flex flex-col gap-4 rounded-lg p-4 bg-white/10 transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<h3 class="text-accent-yellow text-2xl font-bold text-center">Whale</h3>
+<a href="https://youtu.be/J6N2SpVKKd8?si=Ve9GlMd1bcUx5RI2"><div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A giant humpback whale breaching the ocean surface" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAz40o7iZCaEkKFzzn58Tww2dnlM4y1UhapBskDQutfmmBygchLcYnvGlacO5A6whTgSSjPesAK5M-gFCtROEukITf4pQTC0PGy495NRK6n_UHRpRg6jFb2faZZllsvvbC6DwTXeWDM01rXt3g7QmhaL8kZt5CfxMYY5YdXDYpUwqhpmHX1-atWrCJKuCdmRZfiAT_XSNa6-tQxrm4u390Ci2OOq1mtYptUCLOOepz1f-O9h7gvnCCvy9-4QOXXdiKenh0CobRzul5K");'></div>
+</a>
+</div>
+<div class="flex flex-col gap-4 rounded-lg p-4 bg-white/10 transition-transform duration-300 hover:scale-105 hover:bg-white/20 lg:col-start-2">
+<h3 class="text-accent-yellow text-2xl font-bold text-center">Seahorse</h3>
+<a href="https://youtu.be/SBnu1-VxFaU?si=9o98eqV_ezVBpu9q"><div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg" data-alt="A small, delicate seahorse clinging to a piece of coral" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTIgoOgYZJitsHfaKO2PLGjt9jdKQUpBYD9m42pPhxr36wcOEJnuq4B4BAwnBYcAK6WjprhEniy5TGDfsj775HqOaPyqngWZnD7xiMic0QRH74DzG-3OA59R-BI6FohbOPU1zeAqmglcPyzeAh3HPTGAhB3Fq_MFn3INn0uNyLNEZBAJK7JZnamon1X38iNX6pO0CJTC-chU7-XHUPaeZPBeQIMdmbIQ49evH0BdoZhokvbXM4ctq4LxNyIHYb0dMr642sJdz_aKXp");'></div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

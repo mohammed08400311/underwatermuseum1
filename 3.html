@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="dark" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>العب معانا</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        body {
+            position: relative;
+        }
+        .bubble {
+            position: absolute;
+            bottom: -150px;
+            width: 40px;
+            height: 40px;
+            background: rgba(47, 186, 174, 0.2);
+            border-radius: 50%;
+            opacity: 0.5;
+            animation: rise 10s infinite ease-in;
+            z-index: 0;
+        }
+        .bubble:nth-child(1) { left: 10%; animation-duration: 8s; }
+        .bubble:nth-child(2) { left: 20%; animation-duration: 5s; animation-delay: 1s; width: 25px; height: 25px; }
+        .bubble:nth-child(3) { left: 25%; animation-duration: 7s; animation-delay: 2s; }
+        .bubble:nth-child(4) { left: 40%; animation-duration: 11s; animation-delay: 0s; width: 35px; height: 35px; }
+        .bubble:nth-child(5) { left: 55%; animation-duration: 6s; animation-delay: 1s; }
+        .bubble:nth-child(6) { left: 65%; animation-duration: 8s; animation-delay: 3s; width: 20px; height: 20px; }
+        .bubble:nth-child(7) { left: 75%; animation-duration: 12s; animation-delay: 2s; }
+        .bubble:nth-child(8) { left: 85%; animation-duration: 9s; animation-delay: 4s; width: 30px; height: 30px; }
+        .bubble:nth-child(9) { left: 50%; animation-duration: 6s; animation-delay: 4s; width: 22px; height: 22px; }
+        .bubble:nth-child(10) { left: 90%; animation-duration: 10s; animation-delay: 1s; }
+        @keyframes rise {
+            0% {
+                bottom: -100px;
+                transform: translateX(0);
+            }
+            50% {
+                transform: translateX(50px);
+            }
+            100% {
+                bottom: 100vh;
+                transform: translateX(-50px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#003f5c] font-display">
+<div class="fixed inset-0 w-full h-screen overflow-hidden">
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+<div class="bubble"></div>
+</div>
+<div class="relative z-10 flex w-full flex-col items-center justify-center p-4 sm:p-6 md:p-8">
+<div class="layout-container flex flex-col items-center w-full max-w-7xl">
+<header class="w-full py-8 md:py-12 text-center">
+<h1 class="text-white text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight">العب معانا</h1>
+</header>
+<main class="w-full">
+<div class="grid w-full grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 md:gap-10 pb-12">
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+
+
+
+<div class="w-full bg-cover bg-center aspect-video" data-alt="A cartoonish underwater scene with colorful numbered bubbles floating upwards." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDIGZYIaouqf-QqtuudVM8z4p0Ahpu7QMwXskCyNcA7p_osGl6l0plGnEbG7O90AURYgZJ9mR8mmcvlmXTHJzpdqRAOacLCm-udp5IVYeVnu7nU1WTDVd6oFzsRuukTuzm1WF0elQhVXTDerRPy7EbiXWBozWxp0mslzljqPl09DbYfH4Rcq3HIlHrv7ir35ZOZxPVbhjcxD4UeIQd8ffsa4r5S2-vGzI6u1NDwYI68InQs_ClBv2-IRlyKvPfOBx2YTIGG3CWfjNH");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Number Bubbles</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Learn to count by popping the correct bubbles!</p>
+<a href="https://wordwall.net/resource/102647221/untitled2"><button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button></a>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Vibrant cartoon sea creatures like a crab, turtle, and fish, each fitting into a shape outline like a star, circle, or square." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuOXijDOlZBUHYPzE5BB8vcF6Eo_kvOS4IEXUsRK2MQBVO8n0tsxU_uuub9Iws5Rpej2dUfsqx9FVaxWrGgbx3T4wYW6D0WeolU3YUeUNLS-rH1T0_XZj_FGCON6GlU51txtLgVhezkU7eHgPW32BRgrzVhPa8wZIdTD67YbL15Zg7ZZmfNcsPe990SpFPdFVlNHtMFmApbXcX-NDXhWAhli-CdKbhBu-kiqAac98W05bh3OW2HH9u1xwnn5meX9DdnWh7XJknUR8h");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Ocean Shapes</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Match the shapes with the sea creatures!</p>
+<a href="https://wordwall.net/resource/102647976/%D9%82%D8%A7%D8%B9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1"><button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button></a>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("لعبه.png");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Coral Colors</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Learn colors with the beautiful coral reef.</p>
+<a href="https://wordwall.net/resource/102671991"><button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button></a>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("لعبه1.jpeg");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Alphabet Soup</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Find the letters floating in the sea.</p>
+<a href="https://wordwall.net/resource/102673039/untitled1"><button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button></a>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5d5HyArswosePv00qyicKRiXH59L05QQIrFUh9wYmaek6xC4hUcQvFkSepiEBPnxNYUWcMUhisqR9HH0Ppg6MyfbU1ScaOT26qxGovPW1FOvdO8Xf_pw_nBdW3QHYqlxIc_jveF-eyFgT7NphTn5MtWE5e2rdgbiNHG-Z6uXQUPrCIbMayJCAs9Zq9X3Lf3jHl5w9R46ixDtk2qvBQ7ObXRVgIgxDc8n0Tiz5EBK5MouT8XU4lAnsEAbzVpL-Tnwnf-Jjha9t7uvJ");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Fish Friends</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Match the fish to their family.</p>
+<a href="https://wordwall.net/resource/102672380"><button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button></a>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEvkGQtpZPwx0kEZtlBvHOfNw8HYQZ-lYE-c-UJBZV4qkXRmSZyn15O5CaqzAprgSBjYfU1_j9yYlH8VLtovq79cUo8znwTt49u1KWDBdnrlI02s7gwad4jCrB5xNiUXR_LBaDMb_Ou-8kkpeDDxsjOHvJXEbsZddJe68TD3mzNubTAFH0jjuQ-S3_dOeB-hDp2jF0t49NG5BoXv095xGk3APIMmipGtW52o6UmcxDDg2FES9UGquV6LvcFI0yZbRrcrHi--cKJPje");'>'&gt;</div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Treasure Hunt</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Solve puzzles to find the hidden treasure.</p>
+<a href="https://wordwall.net/resource/102674927"><button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button></a>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4lLUH-eOagM_nF7HKc2_SjqmUf21zhrproDxwgmdC9GInrjwc-XUCuBFqQ4B2vN0QOcPydGswH92r4Xa7xu0uhWSoeCK6D6E_z08sdYnYpGl-P8jWjF1-NBtC9kRmYQAwVOickOZ3VBI5Mhw7zNgezzzSxWko9aQwmxrZjVKHB4_7YGoBlAuVhBHvRKF9LKugIbQlIuv63oxZYK43PHgihPmh3FvxobHaWLdkljzAMDVCIUHq8ocmTujJ8LnVaPmbd6-aWfj3VBFT");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Jellyfish Jump</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Help the jellyfish jump over obstacles.</p>
+<a href="https://wordwall.net/resource/102676678/untitled2"><button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button></a>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkdBTcmRV3CLpLPFn8G6lQaW3GckF49VZESaOqTM1w_35jEZoc0Vz-mQx3NywxvcBqy9wc_Eg2aibuYQlChUQqd9VmvfXQZlTeA3hLd_8zFhrT3ZcgqxeFSJulfPuFlD6pkqRNJ6d0sroHu9oo4b478do_cBnAFcCWsKhmd7ABu93fDNmtu6FMw2O4y_jv2e0j1MzfCTDSN8WTysROwzZKl-F7gSZ-laSVhz2JeKF0MZlAE-HlGycRbGjr19JPERmeOgvdEYvqnlc-");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Turtle Race</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Race with the turtles to the finish line.</p>
+<button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgjcox_pkhAqsK-rtu9h9cqgVV9oroEFTXbbpAJGUIvs96tOkULR3Hjkq6oGN7kaNSBedlSLiE4JiScQAHNqR2m0r2EAYqZI0MV1gh5s6DRh185CINjWw9i_rfKc1lbmwgFJcic4KtcA9nMIaKABXRKKvGdLl7V4oKaemQWAlQaDbqjFhJmQQR7OB8FrTT9vvL5UL1mmLfb-1P59YbJ3JTRUGE0mjCoyaHmOgRaOiul-EeksaBNh47hsPTZ0HgsNBmmgXdoEs08xE4");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Dolphin Dash</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Guide the dolphin through the hoops.</p>
+<button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 rounded-xl bg-white/10 p-6 text-center backdrop-blur-sm transition-transform duration-300 hover:scale-105 hover:bg-white/20">
+<div class="w-full overflow-hidden rounded-lg">
+<div class="w-full bg-cover bg-center aspect-video" data-alt="Placeholder image for a game" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBOwYloaCJ2uWtRltqiL6peyWRc09laaDn0BrbhKP_SYv3T1KAZv2Hd4KA0szEV4YQFE1p5eWyQRtGb0_EO71VM0RAAo8UcCPZz1BJL1rHZ1ynumy7xmKuyIh_0__rrfzTp5eQNj32vyw4gtZyPHdf5PYkI3h8N56FRmHML2cqztzxncR3vMy8sWyde-N950JTNTb25IzTeBZvBxHJifdEVgVHSKKMJ2AAySnTV7BMhym966Q-vJflZR2Tk3M4ykjaIT_xfcntuUV2");'></div>
+</div>
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-2xl font-bold text-white">Seahorse Songs</h2>
+<p class="text-base font-normal text-gray-200 max-w-xs">Create music with the singing seahorses.</p>
+<button class="flex items-center justify-center gap-2 rounded-full bg-[#f7c948] px-8 py-3 text-lg font-bold text-[#003f5c] transition-colors hover:bg-[#ff6f61] hover:text-white">
+<span>ابدأ اللعب</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
